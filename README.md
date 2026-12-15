@@ -2,7 +2,7 @@
 
 A production-grade MERN + TypeScript FinTech workspace that stream-parses payment gateway settlement CSVs (Razorpay / Stripe) against internal order ledgers to surface missing payouts, MDR fee overcharges, amount mismatches, duplicate settlements, and orphan transactions.
 
-**Live Demo:** `https://<your-vercel-url>.vercel.app`  
+**Live Demo:** `https://recon-flow-phi.vercel.app/`  
 *(Click **Continue as Guest** → **Run 10k Sample Batch** to benchmark the streaming engine instantly—no signup required.)*
 
 ---
